@@ -1,0 +1,116 @@
+/* Container */
+.dashboard-container {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: #f9fafc;
+  min-height: 100vh;
+}
+
+/* Title */
+.dashboard-title {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+/* Cards Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+/* Card */
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Colors */
+.card.users {
+  background: #e3f2fd;
+}
+
+.card.orders {
+  background: #e8f5e9;
+}
+
+.card.revenue {
+  background: #fff3e0;
+}
+
+.card.active {
+  background: #f3e5f5;
+}
+
+/* Number */
+.card-number {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Charts Grid */
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Chart Box */
+.chart-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* .gym-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+} */
+
+.card.plans {
+  background: #e1f5fe;
+}
+
+.card.renewal {
+  background: #fce4ec;
+}
+
+/* .year-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-left: 10px;
+} */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.filter-container {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.year-dropdown,
+.gym-dropdown {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
